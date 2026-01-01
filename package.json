@@ -27,7 +27,7 @@
   "license": "MIT",
   "devDependencies": {
     "@asciidoctor/core": "2.2.0",
-    "addons-linter": "2.1.0",
+    "addons-linter": "9.3.0",
     "archiver": "5.0.0",
     "asciidoctor-kroki": "0.8.2",
     "bestikk-fs": "1.0.0",
@@ -41,7 +41,7 @@
     "font-awesome": "4.7.0",
     "mathjax": "3.0.1",
     "mocha": "^8.1.0",
-    "node-sass": "4.14.1",
+    "node-sass": "9.0.0",
     "puppeteer": "^5.2.1",
     "sinon": "^9.0.2",
     "standard": "14.3.4"
